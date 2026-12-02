@@ -1,8 +1,0 @@
-FitKitchen – popis mobilného wireframu
-
-Hlavička: názov projektu a hamburger menu pre navigáciu medzi podstránkami.
-Carousel: rotujúce fotografie s nadpisom, tlačidlom, šípkami a indikátormi.
-Úvod: krátke predstavenie zamerania webu na zdravé varenie a fitness.
-Hlavné kategórie: tri karty pod sebou (Recepty, Výživa, Fitness), každá s obrázkom, popisom a odkazom.
-Odporúčané recepty: dve karty vedľa seba s obrázkami a tlačidlami na otvorenie detailu receptu.
-Pätička: názov, slogan, odkazy Domov, O nás a Kontakt a copyright.
