@@ -1,0 +1,482 @@
+
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FitKitchen - Domov</title>
+
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Navigácia -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+
+            <a class="navbar-brand" href="index.html">
+                <i class="bi bi-leaf"></i> FitKitchen
+            </a>
+
+            <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#navbarMenu"
+                    aria-controls="navbarMenu"
+                    aria-expanded="false"
+                    aria-label="Otvoriť menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html">Domov</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="recepty.html">Recepty</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="vyziva.html">Výživa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="fitness.html">Fitness</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="potraviny.html">Potraviny</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="o-nas.html">O nás</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="kontakt.html">Kontakt</a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </nav>
+
+    <main>
+
+        <!-- Carousel -->
+        <div id="mainCarousel" class="carousel slide"
+             data-bs-ride="carousel"
+             data-bs-interval="5000">
+
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#mainCarousel"
+                        data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Recepty"></button>
+
+                <button type="button" data-bs-target="#mainCarousel"
+                        data-bs-slide-to="1" aria-label="Výživa"></button>
+
+                <button type="button" data-bs-target="#mainCarousel"
+                        data-bs-slide-to="2" aria-label="Fitness"></button>
+            </div>
+
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="images/carousel-recepty.jpg"
+                         class="d-block w-100"
+                         alt="Zdravé a chutné jedlo">
+
+                    <div class="carousel-caption">
+                        <h1>Zdravo jedz, aktívne ži.</h1>
+                        <p>Objav chutné recepty na každý deň.</p>
+                        <a href="recepty.html" class="btn btn-success">
+                            Objav recepty
+                        </a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="images/carousel-vyziva.jpg"
+                         class="d-block w-100"
+                         alt="Čerstvé ovocie a zelenina">
+
+                    <div class="carousel-caption">
+                        <h2>Vyvážená strava</h2>
+                        <p>Zisti, ako sa stravovať zdravo a rozumne.</p>
+                        <a href="vyziva.html" class="btn btn-success">
+                            Viac o výžive
+                        </a>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="images/carousel-fitness.jpg"
+                         class="d-block w-100"
+                         alt="Fitness tréning">
+
+                    <div class="carousel-caption">
+                        <h2>Pohyb je cesta k zdraviu</h2>
+                        <p>Nájdi tréning, ktorý ti bude vyhovovať.</p>
+                        <a href="fitness.html" class="btn btn-success">
+                            Zobraz tréningy
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button"
+                    data-bs-target="#mainCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Predchádzajúci</span>
+            </button>
+
+            <button class="carousel-control-next" type="button"
+                    data-bs-target="#mainCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Nasledujúci</span>
+            </button>
+
+        </div>
+
+        <!-- Úvodná sekcia -->
+        <section class="container text-center py-5">
+
+            <h2 class="section-title">Vitajte vo FitKitchen</h2>
+
+            <p class="intro-text">
+                Objavte chutné a zdravé recepty, tipy na vyváženú
+                stravu a inšpiráciu na cvičenie. FitKitchen je miesto,
+                kde sa zdravé varenie spája s aktívnym životným štýlom.
+            </p>
+
+        </section>
+
+        <!-- Hlavné kategórie -->
+        <section class="container pb-5">
+
+            <div class="row g-4">
+
+                <!-- Recepty -->
+                <div class="col-12 col-md-4">
+                    <div class="card category-card h-100">
+
+                        <img src="images/recepty.jpg"
+                             class="card-img-top"
+                             alt="Zdravé recepty">
+
+                        <div class="card-body text-center d-flex flex-column">
+                            <h3 class="card-title">Recepty</h3>
+
+                            <p class="card-text">
+                                Chutné a zdravé jedlá na každý deň.
+                            </p>
+
+                            <a href="recepty.html"
+                               class="btn btn-success mt-auto align-self-center">
+                                <i class="bi bi-book"></i>
+                                Zobraziť recepty
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Výživa -->
+                <div class="col-12 col-md-4">
+                    <div class="card category-card h-100">
+
+                        <img src="images/vyziva.jpg"
+                             class="card-img-top"
+                             alt="Zdravá výživa">
+
+                        <div class="card-body text-center d-flex flex-column">
+                            <h3 class="card-title">Výživa</h3>
+
+                            <p class="card-text">
+                                Tipy na zdravú a vyváženú stravu.
+                            </p>
+
+                            <a href="vyziva.html"
+                               class="btn btn-success mt-auto align-self-center">
+                                <i class="bi bi-heart-pulse"></i>
+                                Viac o výžive
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- Fitness -->
+                <div class="col-12 col-md-4">
+                    <div class="card category-card h-100">
+
+                        <img src="images/fitness.jpg"
+                             class="card-img-top"
+                             alt="Fitness a cvičenie">
+
+                        <div class="card-body text-center d-flex flex-column">
+                            <h3 class="card-title">Fitness</h3>
+
+                            <p class="card-text">
+                                Tréningové plány a tipy na cvičenie.
+                            </p>
+
+                            <a href="fitness.html"
+                               class="btn btn-success mt-auto align-self-center">
+                                <i class="bi bi-lightning-charge"></i>
+                                Zobraziť tréningy
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Odporúčané recepty -->
+        <section class="recommended-section py-5">
+
+            <div class="container">
+
+                <h2 class="section-title text-center mb-4">
+                    Odporúčané recepty
+                </h2>
+
+                <div class="row g-3 justify-content-center">
+
+                    <!-- Kuracie stripsy -->
+                    <div class="col-6 col-lg-4">
+                        <div class="card recipe-card h-100">
+
+                            <img src="images/stripsy.jpg"
+                                 class="card-img-top"
+                                 alt="Kuracie stripsy">
+
+                            <div class="card-body text-center d-flex flex-column">
+
+                                <h3 class="card-title">Kuracie stripsy</h3>
+
+                                <p class="recipe-info">
+                                    <i class="bi bi-clock"></i> 30 min
+                                </p>
+
+                                <button class="btn btn-outline-success mt-auto"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#stripsyModal">
+                                    Zobraziť recept
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Ovsená kaša -->
+                    <div class="col-6 col-lg-4">
+                        <div class="card recipe-card h-100">
+
+                            <img src="images/ovsena-kasa.jpg"
+                                 class="card-img-top"
+                                 alt="Ovsená kaša s ovocím">
+
+                            <div class="card-body text-center d-flex flex-column">
+
+                                <h3 class="card-title">Ovsená kaša</h3>
+
+                                <p class="recipe-info">
+                                    <i class="bi bi-clock"></i> 10 min
+                                </p>
+
+                                <button class="btn btn-outline-success mt-auto"
+                                        data-bs-toggle="modal"
+                                        data-bs-target="#kasaModal">
+                                    Zobraziť recept
+                                </button>
+
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="text-center mt-4">
+                    <a href="recepty.html" class="btn btn-success">
+                        Všetky recepty
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Modal - Kuracie stripsy -->
+    <div class="modal fade" id="stripsyModal" tabindex="-1"
+         aria-labelledby="stripsyTitle" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="stripsyTitle">
+                        Kuracie stripsy
+                    </h2>
+
+                    <button type="button" class="btn-close"
+                            data-bs-dismiss="modal"
+                            aria-label="Zavrieť"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <img src="images/stripsy.jpg"
+                         class="img-fluid rounded mb-3"
+                         alt="Kuracie stripsy">
+
+                    <p>
+                        Chutné kuracie stripsy pripravené v teplovzdušnej
+                        fritéze s minimálnym množstvom oleja.
+                    </p>
+
+                    <h3 class="fs-5">Ingrediencie</h3>
+
+                    <ul>
+                        <li>300 g kuracích pŕs</li>
+                        <li>150 ml zakysaného mlieka</li>
+                        <li>50 g kukuričného škrobu</li>
+                        <li>Sladká paprika</li>
+                        <li>Sušený cesnak</li>
+                        <li>Chilli, soľ a čierne korenie</li>
+                        <li>Olej v spreji</li>
+                    </ul>
+
+                    <h3 class="fs-5">Postup prípravy</h3>
+
+                    <ol>
+                        <li>Kuracie mäso nakrájame na pásiky.</li>
+                        <li>Zmiešame zakysané mlieko s koreninami.</li>
+                        <li>Mäso necháme marinovať v chladničke.</li>
+                        <li>Stripsy obalíme v kukuričnom škrobe.</li>
+                        <li>Jemne ich postriekame olejom.</li>
+                        <li>Pečieme pri 190 °C približne 15 až 20 minút, kým vnútorná teplota mäsa nedosiahne 74 °C.</li>
+                    </ol>
+
+                    <div class="alert alert-success">
+                        <strong>Tip:</strong> Podávajte s čerstvou zeleninou
+                        a domácim jogurtovým dipom.
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+                        Zavrieť
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal - Ovsená kaša -->
+    <div class="modal fade" id="kasaModal" tabindex="-1"
+         aria-labelledby="kasaTitle" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h2 class="modal-title fs-5" id="kasaTitle">
+                        Ovsená kaša
+                    </h2>
+
+                    <button type="button" class="btn-close"
+                            data-bs-dismiss="modal"
+                            aria-label="Zavrieť"></button>
+                </div>
+
+                <div class="modal-body">
+
+                    <img src="images/ovsena-kasa.jpg"
+                         class="img-fluid rounded mb-3"
+                         alt="Ovsená kaša">
+
+                    <p>
+                        Jednoduché a výživné raňajky s ovocím,
+                        vhodné na začiatok aktívneho dňa.
+                    </p>
+
+                    <h3 class="fs-5">Ingrediencie</h3>
+
+                    <ul>
+                        <li>60 g ovsených vločiek</li>
+                        <li>200 ml mlieka</li>
+                        <li>1 banán</li>
+                        <li>50 g čučoriedok</li>
+                        <li>1 čajová lyžička medu</li>
+                        <li>Škorica</li>
+                    </ul>
+
+                    <h3 class="fs-5">Postup prípravy</h3>
+
+                    <ol>
+                        <li>Ovsené vločky zmiešame s mliekom.</li>
+                        <li>Varíme na miernom ohni približne 5 minút.</li>
+                        <li>Pridáme med a škoricu.</li>
+                        <li>Ozdobíme banánom a čučoriedkami.</li>
+                    </ol>
+
+                    <div class="alert alert-success">
+                        <strong>Tip:</strong> Pre vyšší obsah bielkovín
+                        môžete pridať grécky jogurt alebo proteín.
+                    </div>
+
+                </div>
+
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary"
+                            data-bs-dismiss="modal">
+                        Zavrieť
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Pätička -->
+    <footer class="site-footer text-center">
+
+        <div class="container">
+
+            <h2>FitKitchen</h2>
+
+            <p>Zdravo jedz, aktívne ži.</p>
+
+            <div class="footer-links">
+                <a href="index.html">Domov</a>
+                <span>|</span>
+                <a href="o-nas.html">O nás</a>
+                <span>|</span>
+                <a href="kontakt.html">Kontakt</a>
+            </div>
+
+            <hr>
+
+            <p class="copyright mb-0">
+                &copy; 2026 FitKitchen
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>

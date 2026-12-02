@@ -1,0 +1,331 @@
+
+:root {
+    --primary-color: #2D5A3D;
+    --secondary-color: #81A684;
+    --background-color: #F5F1E8;
+    --white-color: #FFFFFF;
+    --text-color: #26332B;
+    --light-green: #E8EFE5;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Navigácia */
+
+.navbar {
+    background-color: var(--white-color);
+    padding: 16px 0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.navbar-brand {
+    color: var(--primary-color);
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.navbar-brand:hover {
+    color: var(--primary-color);
+}
+
+.nav-link {
+    color: var(--text-color);
+    font-weight: 500;
+    margin: 0 6px;
+}
+
+.nav-link:hover,
+.navbar-nav .nav-link.active {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+/* Carousel */
+
+.carousel-item {
+    position: relative;
+    background-color: var(--primary-color);
+}
+
+.carousel-item img {
+    height: 480px;
+    object-fit: cover;
+}
+
+.carousel-item::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.45);
+    pointer-events: none;
+}
+
+.carousel-caption {
+    bottom: auto;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+}
+
+.carousel-caption h1,
+.carousel-caption h2 {
+    font-size: 46px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.carousel-caption p {
+    font-size: 20px;
+    margin-bottom: 24px;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    z-index: 3;
+}
+
+.carousel-indicators {
+    z-index: 3;
+}
+
+/* Tlačidlá */
+
+.btn-success {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    padding: 10px 20px;
+    border-radius: 6px;
+}
+
+.btn-success:hover {
+    background-color: #20452D;
+    border-color: #20452D;
+}
+
+.btn-outline-success {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+    border-radius: 6px;
+}
+
+.btn-outline-success:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+/* Úvodná sekcia */
+
+.section-title {
+    color: var(--primary-color);
+    font-weight: bold;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.intro-text {
+    max-width: 750px;
+    margin: 0 auto;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Karty */
+
+.category-card,
+.recipe-card {
+    border: 1px solid #E0E0E0;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: var(--white-color);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.category-card:hover,
+.recipe-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.category-card img {
+    height: 230px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 24px;
+}
+
+.card-title {
+    color: var(--primary-color);
+    font-size: 23px;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+.card-text {
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+/* Odporúčané recepty */
+
+.recommended-section {
+    background-color: var(--light-green);
+}
+
+.recipe-card img {
+    height: 240px;
+    object-fit: cover;
+}
+
+.recipe-info {
+    color: #647568;
+    font-size: 14px;
+}
+
+/* Modálne okná */
+
+.modal-content {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.modal-header {
+    background-color: var(--light-green);
+    color: var(--primary-color);
+}
+
+.modal-title {
+    font-weight: bold;
+}
+
+.modal-body {
+    line-height: 1.7;
+}
+
+.modal-body h3 {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+.modal-body img {
+    width: 100%;
+    max-height: 280px;
+    object-fit: cover;
+}
+
+/* Pätička */
+
+.site-footer {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    padding: 40px 0 24px;
+}
+
+.site-footer h2 {
+    font-weight: bold;
+    font-size: 28px;
+}
+
+.footer-links {
+    margin: 24px 0;
+}
+
+.footer-links a {
+    color: var(--white-color);
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.site-footer hr {
+    border-color: rgba(255, 255, 255, 0.5);
+}
+
+.copyright {
+    font-size: 14px;
+    color: #DCE7DE;
+}
+
+/* Mobilné zariadenia */
+
+@media (max-width: 767.98px) {
+
+    .navbar {
+        padding: 10px 0;
+    }
+
+    .navbar-brand {
+        font-size: 24px;
+    }
+
+    .nav-link {
+        margin: 4px 0;
+    }
+
+    .carousel-item img {
+        height: 280px;
+    }
+
+    .carousel-caption h1,
+    .carousel-caption h2 {
+        font-size: 26px;
+        margin-bottom: 12px;
+    }
+
+    .carousel-caption p {
+        font-size: 14px;
+        margin-bottom: 16px;
+    }
+
+    .carousel-caption .btn {
+        font-size: 14px;
+        padding: 8px 14px;
+    }
+
+    .section-title {
+        font-size: 25px;
+    }
+
+    .intro-text {
+        font-size: 16px;
+    }
+
+    .category-card img {
+        height: 180px;
+    }
+
+    .recipe-card img {
+        height: 130px;
+    }
+
+    .recipe-card .card-body {
+        padding: 12px 8px;
+    }
+
+    .recipe-card .card-title {
+        font-size: 16px;
+    }
+
+    .recipe-card .btn {
+        font-size: 12px;
+        padding: 8px 4px;
+    }
+
+}
+
+body { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+.page-photo { width: 100%; max-height: 340px; object-fit: cover; border-radius: 12px; }
+.breadcrumb a { color: var(--primary-color); }
+.nav-tabs .nav-link { color: var(--primary-color); }
